@@ -1,11 +1,11 @@
 {
- "n": 2,
- "v": "0.02",
+ "n": 3,
+ "v": "0.03",
  "motor": "4.8",
  "jogo": {
-  "path": "ota/jogo-2.pck",
-  "bytes": 338468,
-  "sha256": "c7123d9ea5ccff6da49714980d421dc7f85323e8c4748859010636da2cc4757f"
+  "path": "ota/jogo-3.pck",
+  "bytes": 343556,
+  "sha256": "a8e249520e0f139ca5eed14192f998333e1b99ac3bccb27019dbdc7c62a5f51c"
  },
  "arte": {
   "fonte": "31262de9b5661926",
