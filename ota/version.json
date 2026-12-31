@@ -1,16 +1,16 @@
 {
- "n": 72,
- "v": "0.72",
+ "n": 73,
+ "v": "0.73",
  "motor": "4.8",
  "jogo": {
-  "path": "ota/jogo-72.pck",
-  "bytes": 1047732,
-  "sha256": "9136e4d92d138f8a3c94d393df55e4f470376b7fb12dd0712141dbd4bd8d1a49"
+  "path": "ota/jogo-73.pck",
+  "bytes": 1067716,
+  "sha256": "6235d6f0f5d0f9c8b0dbf071105356630d43bc5f90582268cb508e54e450eda8"
  },
  "arte": {
-  "fonte": "e17f2580ffeb32c7",
-  "path": "ota/arte-e17f2580ffeb32c7.pck",
-  "bytes": 13846544,
-  "sha256": "6e5b6f9bde531e2f023fde6f6b6c42ebda0f7cb7cf2b43fd71aaca84d7010e70"
+  "fonte": "5078b05d9c2a5e5b",
+  "path": "ota/arte-5078b05d9c2a5e5b.pck",
+  "bytes": 14314376,
+  "sha256": "210caa38c7a22253d84e833292c16c71fa4cda72a4361c278ce6a42ce8c3672f"
  }
 }
